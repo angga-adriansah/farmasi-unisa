@@ -1,4 +1,3 @@
-
 <?php
 
 use Illuminate\Support\Facades\Route;
@@ -6,6 +5,14 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\RegistrationController;
 use App\Http\Controllers\PatientController;
 use App\Http\Controllers\VisitController;
+
+// Farmasi routes
+Route::prefix('farmasi')->name('farmasi.')->group(function () {
+    Route::get('/', function () {
+        return view('farmasi.home');
+    })->name('home');
+});
+
 
 // Halaman utama
 Route::get('/', function () {
